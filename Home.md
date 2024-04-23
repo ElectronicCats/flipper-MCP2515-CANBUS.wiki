@@ -1,0 +1,2 @@
+## ### # ## ## Welcome to the flipper-MCP2515-CANBUS wiki!
+This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS network. You can read the messages that are transmitted, watching every byte of every node in the network, also you can take any message and reply it or send other data with the same address. All this features with the purpose of make easier activities like analysis, error detection and control peripherals by the network.
