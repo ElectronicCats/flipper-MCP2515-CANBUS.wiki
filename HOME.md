@@ -7,8 +7,8 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 
 ## Menu’s description
 ### Main Menu
-<img width="256" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/8ee7d2ef-7276-45bb-a9f5-86fded39d2ff">
-<img width="256" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/c2a29a1e-4f80-4780-b398-cc937bf3e912">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/8ee7d2ef-7276-45bb-a9f5-86fded39d2ff">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/c2a29a1e-4f80-4780-b398-cc937bf3e912">
 
 * Sniffing(Watch data traveling through a CANBUS network)
 * Sender (Send a packet of data through a CANBUS network)
