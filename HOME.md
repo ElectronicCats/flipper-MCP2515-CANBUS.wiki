@@ -6,5 +6,3 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * Unleashed Firmware installed on Flipper (Tested on unlshd-071e)
 
 ## Menu’s description
-
-## Install Unleashed Version on Flipper
