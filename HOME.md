@@ -18,6 +18,7 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 
 ### Sniffing
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/2ea09a81-9b8e-4c3f-b34b-5ea9d1ed421e">
+
 * Here appears the id's of the CANBUS network
 ### Sender
 * SEND MESSAGE (Send the packet of message)
