@@ -1,0 +1,2 @@
+# HOW TO INSTALL UNLEASHED FIRMWARE
+To install the unleashed firmware on your Flipper Zero you need go to the repository of the DarkFlippers [here](https://github.com/DarkFlippers/unleashed-firmware?tab=readme-ov-file).
