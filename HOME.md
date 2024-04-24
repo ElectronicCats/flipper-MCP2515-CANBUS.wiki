@@ -13,6 +13,7 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * Settings (Change general configuration)
 * About (See general information of the plugin)
 ### Sniffing
+* Here appears the id's of the CANBUS network
 ### Sender
 ### Read LOG
 ### Settings
