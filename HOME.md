@@ -21,6 +21,9 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 
 * Here appears the id's of the CANBUS network
 ### Sender
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/8594e91f-a741-44d7-8b74-fae5a0654cfa">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/93c5cb57-690c-46a2-8a42-9a6f3da472b9">
+
 * SEND MESSAGE (Send the packet of message)
 * Choose Id (Choose any previously Id from the CANBUS network)
 * Id (Here will watch the value of the I'd)
