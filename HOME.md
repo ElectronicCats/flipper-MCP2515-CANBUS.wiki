@@ -15,6 +15,13 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 ### Sniffing
 * Here appears the id's of the CANBUS network
 ### Sender
+* SEND MESSAGE (Send the packet of message)
+* Choose Id (Choose any previously Id from the CANBUS network)
+* Id (Here will watch the value of the I'd)
+* DLC (Select the data length of the message)
+* Request (To request information from other node)
+* CLIC TO SET DATA (Set the data of the message)
+* Byte [n] (Set the data of the Byte)
 ### Read LOG
 ### Settings
 ### About Us
