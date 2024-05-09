@@ -32,6 +32,10 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * CLIC TO SET DATA (Set the data of the message)
 * Byte [n] (Set the data of the Byte)
 ### Read LOG
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/df0ba1a9-92c9-4cc9-abbe-6540ac7898a7">
+
+* Log Files (Can see the saved log files during a sniffing).
+
 ### Settings
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/9730b956-6d2f-4d7b-90e4-09d8c162c32f">
 
@@ -39,3 +43,5 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * Clock (Is not configurable, it shows the clock frequency of work)
 * Save LOGS? (Set if save or not the data on file LOGS)
 ### About Us
+
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/9730b956-6d2f-4d7b-90e4-09d8c162c32f">
