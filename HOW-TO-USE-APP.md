@@ -1,4 +1,5 @@
-# HOW TO SNIFF A CANBUS NETWORK
-# HOW TO SEND A MESSAGE
-# HOW TO SAVE LOGS
-# HOW TO READ SAVED LOGS
+# Install Firmware
+# Install App
+# How to sniffing a CANBUS Network
+# How to save Logs
+# How to built a package manually en send it
