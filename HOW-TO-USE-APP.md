@@ -13,12 +13,24 @@ First install on your computer the QFlipper app on your computer, you can find i
 
 # How to sniffing a CANBUS Network
 To sniffing a CANBUS network you need to select the "Sniffing" option on the Menu.
+<p align="center">
+<img width="600" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/1606aceb-2ad5-4404-99a7-68dd1ad0a963">
+</p>
 
 If the Flipper CANBUS addon is not connected, the following screen will appear.
+<p align="center">
+<img width="600" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/97d3cab2-69a1-4158-b1b0-fe30644a9348">
+</p>
 
 If the Flipper CANBUS addon is connected you will watch a menu with the address(in hexadecimal format) of every node in the CANBUS network (If the device is not connected to the CANBUS network, you will se an empty menu and only can watch the header).
+<p align="center">
+<img width="600" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/6ba66637-fac8-4874-bbc5-d9f2f7f3537f">
+</p>
 
 Then you can enter at any address and watch the data is sending that node. You can see the address, the data lenght, and every byte is sending by the node, it is diveded with square brackets with it respective value in hexadecimal format ( [Byte Number]: XX value ). At the last comes the delay time of the message.
+<p align="center">
+<img width="600" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/72a87568-e9dc-473c-ac43-27ccc67b692e">
+</p>
 
 # How to save Logs
 ## Save Logs
@@ -28,7 +40,11 @@ First select the settings option on the Main Menu and then go to the last option
 * The Only Address option works to save only the data is sending for one node in the CANBUS network.
 
 ### Save All Data
-To save all data you must choose the "Save All" option in the settings menu, then return to the Main Menu and select the "Sniffing" option. When you enter to the "Sniffing" option the data starts to save in a Log file. The file will have the following name "Log_X" (X represent the number of log is saved).
+To save all data you must choose the "Save All" option in the settings menu, then return to the Main Menu and select the "Sniffing" option. When you enter to the "Sniffing" option the data starts to save in a Log file with the following name "Log_X" (X represent the number of log is saved).
+
+
+### Save Only One Address
+To save only the data of one address, you must choose the "Only Address" option on the settings menu, do the same process of select the "Sniffing" option on the main menu, now you need to choose one address to start save the data, then it starts to save in a Log file with the name of ""
 
 ## Open Logs
 
