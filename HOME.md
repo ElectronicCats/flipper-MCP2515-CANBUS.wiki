@@ -44,4 +44,6 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * Save LOGS? (Set if save or not the data on file LOGS)
 ### About Us
 
-<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/9730b956-6d2f-4d7b-90e4-09d8c162c32f">
+<img width="300" src="">
+<img width="300" src="">
+<img width="300" src="">
