@@ -34,8 +34,15 @@ Then you can enter at any address and watch the data is sending that node. You c
 
 # How to save Logs
 ## Save Logs
-First select the settings option on the Main Menu and then go to the last option "Save LOGS?". You could choose between "Save All" or "Only Address". 
+First select the settings option on the Main Menu and then go to the last option "Save LOGS?". You could choose between "No save","Save All" or "Only Address". 
 
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/a5ca7b9d-41b6-4a23-932a-75b20c633422">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/584db1f8-e7fd-429f-b504-e8d5b345a110">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/a7cff86f-b95d-49d5-bfe7-bd6797ab922a">
+</p>
+
+* The No Save option works only to not save any data.
 * The Save All option works to save all data is sending through the CANBUS network
 * The Only Address option works to save only the data is sending for one node in the CANBUS network.
 
@@ -44,8 +51,8 @@ To save all data you must choose the "Save All" option in the settings menu, the
 
 
 ### Save Only One Address
-To save only the data of one address, you must choose the "Only Address" option on the settings menu, do the same process of select the "Sniffing" option on the main menu, now you need to choose one address to start save the data, then it starts to save in a Log file with the name of ""
+To save only the data of one address, you must choose the "Only Address" option on the settings menu, do the same process of select the "Sniffing" option on the main menu, now you need to choose one address to start save the data, then it starts to save in a Log file with the name of "L_address_dd_mm_yyyy_X". Address is the direction you sniffed, "dd" is day, "mm" is mounth, "yyyy" is the year and "X" is the number of file you sniffed in that address. 
 
 ## Open Logs
-
+To Open the logs are saved, on main menu you must choose the Open LOGS 
 # How to built a package manually en send it
