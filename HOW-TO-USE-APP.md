@@ -10,6 +10,7 @@ If you want the tested version here is the [link](https://lab.flipper.net/?url=h
 # Install App
 First install on your computer the QFlipper app on your computer, you can find it  [here](https://flipperzero.one/update) download and install. Then go to the CANBUS APP repository, select the release version, and download the .fap file.
 
+[Comming Soon ...] [Need the release]
 
 # How to sniffing a CANBUS Network
 To sniffing a CANBUS network you need to select the "Sniffing" option on the Menu.
@@ -47,12 +48,17 @@ First select the settings option on the Main Menu and then go to the last option
 * The Only Address option works to save only the data is sending for one node in the CANBUS network.
 
 ### Save All Data
-To save all data you must choose the "Save All" option in the settings menu, then return to the Main Menu and select the "Sniffing" option. When you enter to the "Sniffing" option the data starts to save in a Log file with the following name "Log_X" (X represent the number of log is saved).
+To save all data you must choose the "Save All" option in the settings menu, then return to the Main Menu and select the "Sniffing" option. When you enter to the "Sniffing" option the data starts to save in a Log file with the following name "Log_N" (N represent the number of log is saved).
 
 
 ### Save Only One Address
-To save only the data of one address, you must choose the "Only Address" option on the settings menu, do the same process of select the "Sniffing" option on the main menu, now you need to choose one address to start save the data, then it starts to save in a Log file with the name of "L_address_dd_mm_yyyy_X". Address is the direction you sniffed, "dd" is day, "mm" is mounth, "yyyy" is the year and "X" is the number of file you sniffed in that address. 
+To save only the data of specific address, you must choose the "Only Address" option on the settings menu, do the same process of select the "Sniffing" option on the main menu, now you need to choose one address to start saving the data, then it will be saved in a Log file with the name of "L_address_dd_mm_yyyy_N". Address is the direction you sniffed, "dd" represents the day, "mm" represents the mounth, "yyyy" represents the year and "N" represents the number of file you sniffed in that address. 
 
 ## Open Logs
-To Open the logs are saved, on main menu you must choose the Open LOGS 
+To Open the logs are saved, on main menu you must choose the "Open LOGS" option. You will see all the files are saved with CANBUS data.
+To watch the data select the file you look for, if you want to see all the data of CANBUS network select the files with name "Log_N".
+
+If you want to see the data of specific address
+
+ 
 # How to built a package manually en send it
