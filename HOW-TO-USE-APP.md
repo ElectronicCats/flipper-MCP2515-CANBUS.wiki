@@ -12,13 +12,24 @@ First install on your computer the QFlipper app on your computer, you can find i
 
 
 # How to sniffing a CANBUS Network
-To sniff a CANBUS network you need to select the Sniffer option on the Menu.
+To sniffing a CANBUS network you need to select the "Sniffing" option on the Menu.
 
 If the Flipper CANBUS addon is not connected, the following screen will appear.
 
 If the Flipper CANBUS addon is connected you will watch a menu with the address(in hexadecimal format) of every node in the CANBUS network (If the device is not connected to the CANBUS network, you will se an empty menu and only can watch the header).
 
-Then you can enter at any address and watch the data is sending that node. You can see the address, the data lenght, and every byte is sending by the node is diveded with square brackets with it respective value in hexadecimal format ( [Byte Number]: XX value ). At the last comes the delay time of the message.
+Then you can enter at any address and watch the data is sending that node. You can see the address, the data lenght, and every byte is sending by the node, it is diveded with square brackets with it respective value in hexadecimal format ( [Byte Number]: XX value ). At the last comes the delay time of the message.
 
 # How to save Logs
+## Save Logs
+First select the settings option on the Main Menu and then go to the last option "Save LOGS?". You could choose between "Save All" or "Only Address". 
+
+* The Save All option works to save all data is sending through the CANBUS network
+* The Only Address option works to save only the data is sending for one node in the CANBUS network.
+
+### Save All Data
+To save all data you must choose the "Save All" option in the settings menu, then return to the Main Menu and select the "Sniffing" option. When you enter to the "Sniffing" option the data starts to save in a Log file. The file will have the following name "Log_X" (X represent the number of log is saved).
+
+## Open Logs
+
 # How to built a package manually en send it
