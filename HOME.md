@@ -53,7 +53,8 @@ This is a plug-in for Flipper Zero that allows you to interact with a CAN-BUS ne
 * Clock (Is not configurable, it shows the clock frequency of work)
 * Save LOGS? (Set if save or not the data on file LOGS)
 ### About Us
-
+Here comes the basic information about the CANBUS APP 
+<img width="300" src="">
 <img width="300" src="">
 <img width="300" src="">
 <img width="300" src="">
