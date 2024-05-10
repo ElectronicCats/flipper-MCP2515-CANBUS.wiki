@@ -90,12 +90,12 @@ Here you have the next options:
 
 When you select the option Choose Id, if you haven't already sniffed the next screen will be displayed.
 <p align="center">
-<img width="300" src="">
+<img width="300" src="ttps://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/5e9b2678-f21f-402e-bf7b-7f4280dccd78">
 </p>
 If you have already sniffed the network, the address in the network will be display and you can select one and replicate it data.
 <p align="center">
-<img width="300" src="">
-<img width="300" src="">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/58199020-8c2e-4fc7-b21e-945fc4c283f0">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/3be2ddce-5c30-4762-95bc-e9b4b0ccfb00">
 </p>
 
 If you want to change the id, select the "Id" option and can write it in hex format and it will be set.
@@ -117,5 +117,9 @@ With the "Byte[n]"
 <img width="300" src="">
 </p>
 
-When you send a message 
+When you send a message you can have three posibilities, the message was sent okay, the message was sent wrong or device not connected (You must have the Flipper CANBUS addon).
+<p align="center">
+<img width="300" src="">
+<img width="300" src="">
+</p>
 
