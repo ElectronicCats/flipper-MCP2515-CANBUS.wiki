@@ -142,9 +142,10 @@ If you want to set the bytes, you can do it by two ways. With the option "CLIC T
 </p>
 
 ## Send the message
-When you send a message you can have three posibilities, the message was sent okay, the message was sent wrong or device not connected (You must have the Flipper CANBUS addon).
+When you send a message you can have three posibilities, the message was sent okay, the message was sent wrong or device not connected (You must connect the Flipper CANBUS addon).
 <p align="center">
-<img width="300" src="">
-<img width="300" src="">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/08a7fd01-bede-4808-b655-0b9f87445a9d">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/9e4ce3cc-2b42-4c16-9654-517d3c420a03">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/4faa7baa-05bc-491d-a840-c297096d3333">
 </p>
 
