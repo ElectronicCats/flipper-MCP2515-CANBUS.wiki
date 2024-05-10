@@ -110,9 +110,11 @@ If you want to change the id, select the "Id" option and can write it in hex for
 If you want to set the bytes, you can do it by two ways. With the option "CLIC TO SET DATA" you can modify all the bytes or with one of the options of "Byte[n]" to modify only one byte of the data.
 <p align="center">
 With the "CLIC TO SET DATA" option
-<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/fc4861a4-b539-486a-868f-13522a73cb86">
-<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/7533f1c2-c322-4d1a-a210-4e007ac6a6a6">
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/2b5aff06-7261-4d37-9b02-b7dc591f36de">
+
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/7533f1c2-c322-4d1a-a210-4e007ac6a6a6">
+
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/fc4861a4-b539-486a-868f-13522a73cb86">
 </p>
 
 <p align="center">
