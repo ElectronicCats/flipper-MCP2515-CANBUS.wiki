@@ -76,7 +76,7 @@ In the Main menu you must select the "Sender" option and you will have the follo
 
 <p align="center">
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/d688d15d-0361-404e-a1d4-c448ba26fd55">
-<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/db051643-ffe3-45a8-981e-8953fd4f4c30">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/f4b2c00a-6c6c-4359-a739-a4123257e8cc">
 </p>
 
 Here you have the next options: 
@@ -90,7 +90,7 @@ Here you have the next options:
 
 When you select the option Choose Id, if you haven't already sniffed the next screen will be displayed.
 <p align="center">
-<img width="300" src="ttps://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/5e9b2678-f21f-402e-bf7b-7f4280dccd78">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/5e9b2678-f21f-402e-bf7b-7f4280dccd78">
 </p>
 If you have already sniffed the network, the address in the network will be display and you can select one and replicate it data.
 <p align="center">
