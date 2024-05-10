@@ -109,6 +109,19 @@ If you want to change the id, select the "Id" option and can write it in hex for
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/37503052-a7a9-43c4-bf60-04ad7d47aa2e">
 </p>
 
+## Set data lenght code and remote request
+The quantity of bytes are set in the "DLC" option, if you want to increment press right button and to decrement press left button. (The maximum number is eight).
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/964ec371-8f80-4841-a000-b3ff618c830e">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/22afd675-5db0-4fbf-a2d2-2dfe9e0dc0af">
+</p>
+
+To set the message as a remote request, select the "Request" option and you can configure as 0 or 1. 
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/5207df6c-bdb9-4421-90c4-6dab4e03f59d">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/78fda668-32a6-4b91-a78f-4a736b1392bc">
+</p>
+
 ## Set data
 If you want to set the bytes, you can do it by two ways. With the option "CLIC TO SET DATA" you can modify all the bytes or with one of the options of "Byte[n]" to modify only one byte of the data.
 
