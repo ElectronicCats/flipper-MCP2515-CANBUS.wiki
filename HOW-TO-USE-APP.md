@@ -56,9 +56,10 @@ To save only the data of specific address, you must choose the "Only Address" op
 
 ## Open Logs
 To Open the logs are saved, on main menu you must choose the "Open LOGS" option. You will see all the files are saved with CANBUS data.
+
 To watch the data select the file you look for, if you want to see all the data of CANBUS network select the files with name "Log_N".
 
-If you want to see the data of specific address
+If you want to see the data of specific address, look for a file with the name "L_(address)_(dd)_(mm)_(yyyy)_N".
 
  
 # How to built a package manually en send it
