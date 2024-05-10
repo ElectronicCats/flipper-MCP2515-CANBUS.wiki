@@ -88,6 +88,7 @@ Here you have the next options:
 * CLIC TO SET DATA (Set all Data)
 * Byte[N] (Set an specific byte)
 
+## Choose Id
 When you select the option Choose Id, if you haven't already sniffed the next screen will be displayed.
 <p align="center">
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/5e9b2678-f21f-402e-bf7b-7f4280dccd78">
@@ -98,6 +99,7 @@ If you have already sniffed the network, the address in the network will be disp
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/3be2ddce-5c30-4762-95bc-e9b4b0ccfb00">
 </p>
 
+## Set Id
 If you want to change the id, select the "Id" option and can write it in hex format and it will be set.
 <p align="center">
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/4b98c33a-6efd-4740-a2ec-296216000597">
@@ -107,6 +109,7 @@ If you want to change the id, select the "Id" option and can write it in hex for
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/37503052-a7a9-43c4-bf60-04ad7d47aa2e">
 </p>
 
+## Set data
 If you want to set the bytes, you can do it by two ways. With the option "CLIC TO SET DATA" you can modify all the bytes or with one of the options of "Byte[n]" to modify only one byte of the data.
 <p align="center">
 With the "CLIC TO SET DATA" option
@@ -124,6 +127,7 @@ With the "Byte[n]"
 <img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/1230f779-0b78-42f7-bbde-19be4cdfb3de">
 </p>
 
+## Send the message
 When you send a message you can have three posibilities, the message was sent okay, the message was sent wrong or device not connected (You must have the Flipper CANBUS addon).
 <p align="center">
 <img width="300" src="">
