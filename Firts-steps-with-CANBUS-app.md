@@ -56,10 +56,19 @@ To save only the data of specific address, you must choose the "Only Address" op
 
 ## Open Logs
 To Open the logs are saved, on main menu you must choose the "Open LOGS" option. You will see all the files are saved with CANBUS data.
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/aa1c60d1-bc64-45c6-8c5f-fe0ddb4931a2">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/24bfb328-2de9-4053-af35-34be8a22e67b">
+</p>
 
 To watch the data select the file you look for, if you want to see all the data of CANBUS network select the files with name "Log_N".
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/cf9ebb61-e624-465d-9695-73bcc3e9cc7c">
+</p>
 
 If you want to see the data of specific address, look for a file with the name "L_address_dd_mm_yyyy_N".
-
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/ce3aed2e-2699-45f2-b5d5-2e07948a004f)">
+</p>
  
 # How to built a package manually en send it
