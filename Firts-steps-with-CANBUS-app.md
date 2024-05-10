@@ -72,3 +72,50 @@ If you want to see the data of specific address, look for a file with the name "
 </p>
  
 # How to built a package manually en send it
+In the Main menu you must select the "Sender" option and you will have the following screen.
+
+<p align="center">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/d688d15d-0361-404e-a1d4-c448ba26fd55">
+<img width="300" src="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/assets/159488665/db051643-ffe3-45a8-981e-8953fd4f4c30">
+</p>
+
+Here you have the next options: 
+* SEND MESSAGE (You send the message with this option)
+* Choose Id (Here you can replicate an address with it data from a CANBUS network)
+* Id (Displays the ID)
+* DLC (The number of bytes will be sent)
+* Request (Displays if the message will be a remote requested)
+* CLIC TO SET DATA (Set all Data)
+* Byte[N] (Set an specific byte)
+
+When you select the option Choose Id, if you haven't already sniffed the next screen will be displayed.
+<p align="center">
+<img width="300" src="">
+</p>
+If you have already sniffed the network, the address in the network will be display and you can select one and replicate it data.
+<p align="center">
+<img width="300" src="">
+<img width="300" src="">
+</p>
+
+If you want to change the id, select the "Id" option and can write it in hex format and it will be set.
+<p align="center">
+<img width="300" src="">
+<img width="300" src="">
+</p>
+
+If you want to set the bytes, you can do it by two ways. With the option "CLIC TO SET DATA" you can modify all the bytes or with one of the options of "Byte[n]" to modify only one byte of the data.
+<p align="center">
+With the "CLIC TO SET DATA" option
+<img width="300" src="">
+<img width="300" src="">
+</p>
+
+<p align="center">
+With the "Byte[n]"
+<img width="300" src="">
+<img width="300" src="">
+</p>
+
+When you send a message 
+
