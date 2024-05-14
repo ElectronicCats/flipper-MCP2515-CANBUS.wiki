@@ -5,11 +5,11 @@
 # [**Home**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki)
 
 ***
-# [**Understanding Flipper CANBus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CANBus-app)
+# [**Understanding Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app)
 
 ***
 
-# [**First Steps Flipper CANBus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Firts-steps-with-Flipper-CANBUS-app)
+# [**First Steps Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-First-steps-with-Flipper-CAN-Bus-app)
 
 ***
 
