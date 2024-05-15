@@ -8,6 +8,6 @@ This wiki will focus on the Flipper App, if you want to learn more about the boa
 
 <div align="center">
  <a href="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app">
-  Next page ->
+  Next page →
  </a>
 </div>
