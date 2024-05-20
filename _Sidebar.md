@@ -5,19 +5,20 @@
 # [**Home**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki)
 
 ***
-# [**Understanding Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app)
-* [**Main Menu**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app#main-menu)
-  * [Sniffing](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app#sniffing)
-  * [Sender](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app#sender)
-  * [Read LOG](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app#read-log)
-  * [Settings](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app#settings)
+
+# [**First Steps Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-First-steps-with-Flipper-CAN-Bus-app)
+* [Install the LoRa CAN Bus Flipper app](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-First-steps-with-Flipper-CAN-Bus-app#install-the-lora-can-bus-flipper-app)
+  * [Requirements](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-First-steps-with-Flipper-CAN-Bus-app#requirements)
+  * [Installation steps](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-First-steps-with-Flipper-CAN-Bus-app#installation-steps)
 
 ***
 
-# [**First Steps Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-First-steps-with-Flipper-CAN-Bus-app)
-* [Install the LoRa CAN Bus Flipper app](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-First-steps-with-Flipper-CAN-Bus-app#install-the-lora-can-bus-flipper-app)
-  * [Requirements](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-First-steps-with-Flipper-CAN-Bus-app#requirements)
-  * [Installation steps](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-First-steps-with-Flipper-CAN-Bus-app#installation-steps)
+# [**Understanding Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app)
+* [**Main Menu**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#main-menu)
+  * [Sniffing](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#sniffing)
+  * [Sender](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#sender)
+  * [Read LOG](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#read-log)
+  * [Settings](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#settings)
 
 ***
 
