@@ -7,7 +7,7 @@ This app allows you to interact with a CAN Bus network. You can read messages th
 This wiki will focus on the Flipper App, if you want to learn more about the board itself visit [**Flipper Add-On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki)
 
 <div align="center">
- <a href="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-Understanding-Flipper-CAN-Bus-app">
+ <a href="https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/1.-First-steps-with-Flipper-CAN-Bus-app">
   Next page →
  </a>
 </div>
