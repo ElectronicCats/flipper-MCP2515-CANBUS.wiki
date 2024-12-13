@@ -16,7 +16,11 @@
 # [**Understanding Flipper CAN Bus app**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app)
 * [**Main Menu**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#main-menu)
   * [Sniffing](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#sniffing)
+  * [Speed Detector](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#speed-detector)
   * [Sender](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#sender)
+  * [Player](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#player)
+  * [Scanner OB2](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#scanner-obd2)
+  * [UDS Services](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#uds-services)
   * [Read LOG](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#read-log)
   * [Settings](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/2.-Understanding-Flipper-CAN-Bus-app#settings)
 
