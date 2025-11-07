@@ -28,7 +28,7 @@
 
 # [**Examples & Tutorials**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials)
 * [**Tutorials**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials#tutorials)
-* [Examples](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials#examples)
+* [**Examples**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials#examples)
   * [Sniffing](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials#sniffing)
   * [Build a packet and send it](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/3.-Examples-&-Tutorials#build-a-packet-and-send-it)
 
