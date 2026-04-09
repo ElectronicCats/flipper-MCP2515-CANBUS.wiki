@@ -35,3 +35,4 @@
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/4.-FAQs)
+* [**Is my car compatible?**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS/wiki/4.-FAQs#is-my-car-compatible-with-the-app-and-hardware)
